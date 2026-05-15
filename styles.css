@@ -1,0 +1,51 @@
+@font-face {
+    font-family: 'korn';
+    src: url('assets/kornucopia.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+
+#kornMP4 {
+  position: fixed;
+  right: 0;
+  bottom: 0;
+  min-width: 100%;
+  min-height: 100%;
+  z-index: -1;
+}
+
+#dateclock {
+    display: flex;
+    flex-direction: column;   /* stack vertically */
+    align-items: center;      /* center horizontally */
+    justify-content: flex-start; /* start from top */
+    height: 100vh;
+    margin: 0;
+    padding-top: 35px;
+}
+
+#date, #clock {
+    height: 100px;
+    border-radius: 12px;
+    background-color: black;
+    opacity: 50%;
+    color: white;
+    font-family: 'korn', sans-serif;
+    font-size: 90px;
+    text-align: center;
+    
+    display: flex;             /* center text inside box */
+    justify-content: center;
+    align-items: center;
+    
+    margin: 10px 0;            /* space between boxes */
+}
+
+#clock {
+    width: 250px
+}
+
+#date {
+    width: 400px
+}
